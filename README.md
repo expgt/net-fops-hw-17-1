@@ -40,11 +40,11 @@
 
 ![2_2](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_2_2.png)
 
-- Задача перемещена в колонку работа и там добавлен комментарий «Frontend Bug» -> «Баг будет устранён путём обновления библиотеки в микрофронтенде».
+- Задача перемещена в колонку «В работе» и там добавлен комментарий «Frontend Bug» -> «Баг будет устранён путём обновления библиотеки в микрофронтенде».
 
 ![2_3](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_2_3.png)
 
-- В выбранной задаче создана дочерня карточка в Backlog доске с названием «Обновить библиотеку» «[LIB-456] Upgrade Material-UI from v4.12.3 to v5.0.0 in product-details microfrontend to resolve layout bugs»
+- В выбранной задаче создана дочерняя карточка в Backlog доске с названием «Обновить библиотеку» «[LIB-456] Upgrade Material-UI from v4.12.3 to v5.0.0 in product-details microfrontend to resolve layout bugs»
 
 ![2_4](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_2_4.png)
 
@@ -66,11 +66,11 @@
 
 3. Создание задачи по Backend
 
-- Созданы две задачи в Backlog доске «Backend — Integration with YandexPay» и Поправить bug на Backend.
+- Созданы две задачи в Backlog доске «Backend — Integration with YandexPay» и «Поправить bug на Backend».
 
 ![3_1](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_1.png)
 
-- Добавлена дочерняя задача в задачу «Поправить bug на Backend», назована «Update API Endpoint for Improved Error Handling», получившаяся подзадача перемещена в колонку «Готово для тестирования».
+- Добавлена дочерняя задача в задачу «Поправить bug на Backend», подзадача названа «Update API Endpoint for Improved Error Handling», получившаяся подзадача перемещена в колонку «Готово для тестирования».
 
 ![3_2_1](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_2_1.png)
 
