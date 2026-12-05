@@ -4,7 +4,7 @@
 - Научиться настраивать Scrum и Kanban доски в Kaiten.
 - Понять жизненный цикл задачи в Scrum: от создания до завершения.
 - Освоить работу с подзадачами, комментариями и трудозатратами.
-- Научится настраивать дополнительные колонки
+- Научиться настраивать дополнительные колонки
 
 ## Инструменты, которые пригодятся для выполнения задания
 
@@ -66,28 +66,28 @@
 
 3. Создание задачи по Backend
 
-- Создайте две задачи в Backlog доске, например «Backend — Integration with YandexPay».
+- Созданы две задачи в Backlog доске «Backend — Integration with YandexPay» и Поправить bug на Backend.
 
 ![3_1](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_1.png)
 
-- Добавьте дочернюю задачу в задачу «Поправить bug на Backend», назовите её «Update API Endpoint for Improved Error Handling», получившуюся подзадачу переместите в колонку «Готово для тестирования».
+- Добавлена дочерняя задача в задачу «Поправить bug на Backend», назована «Update API Endpoint for Improved Error Handling», получившаяся подзадача перемещена в колонку «Готово для тестирования».
 
 ![3_2_1](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_2_1.png)
 
 ![3_2_2](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_2_2.png)
 
-- Переместите новую дочернюю задачу в колонку «В работе» и добавьте комментарий «Update the API endpoint to enhance error handling mechanisms.» После добавьте трудозатраты (4ч) и переместите задачу в колонку «Готово для тестирования».
+- Новая дочерняя задача перемещена в колонку «В работе» и добавлен комментарий «Update the API endpoint to enhance error handling mechanisms.» Также добавлены трудозатраты (4ч) и задача перемещена в колонку «Готово для тестирования».
 
 ![3_3_1](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_3_1.png)
 
 ![3_3_2](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_3_2.png)
 
-- В новой колонке «Готово для тестирования» добавьте следующий комментарий «All tests passed successfully» и трудозатраты (1ч). Переместите в колонку «Готово».
+- В новой колонке «Готово для тестирования» добавлен комментарий «All tests passed successfully» и трудозатраты (1ч). Задача перемещена в колонку «Готово».
 
 ![3_4_1](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_4_1.png)
 
 ![3_4_2](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_4_2.png)
 
-- Завершите задачу/карточку «Поправить bug на Backend» переместив в колонку «Готово».
+- Задача «Поправить bug на Backend» завершена перемещением в колонку «Готово».
 
 ![3_5](https://github.com/expgt/net-fops-hw-17-1/blob/main/17_1_3_5.png)
